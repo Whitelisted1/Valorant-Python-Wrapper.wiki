@@ -1,6 +1,6 @@
 <details><summary>Listen for presence updates</summary>
 
-**Last updated v0.1.0**
+**Last updated v0.1.1**
 
 This listens for all presence updates done by friends (ex. in game score updates)
 
@@ -45,7 +45,7 @@ time.sleep(9999)
 
 <details><summary>Get all items in the local account's shop</summary>
 
-**Last updated v0.1.0**
+**Last updated v0.1.1**
 
 This fetches all items in the local account's current shop. You can access the item ID, cost, etc with this.
 
@@ -63,7 +63,7 @@ for item in store.accessory_shop:
     print(item.item_ID, item.cost)
 
 for bundle in store.bundles:
-    print("---", bundle.bundle_ID, bundle.bundle_price, "---")
+    print("---", bundle.bundle_ID, bundle.bundle_cost, "---")
     for item in bundle.items:
         print(item.item_ID, item.amount, item.item_type)
 
@@ -73,7 +73,7 @@ for bundle in store.bundles:
 
 <details><summary>Get the local accounts's party</summary>
 
-**Last updated v0.1.0**
+**Last updated v0.1.1**
 
 Fetches the local account's current party, allowing you to generate party codes, get the users, etc.
 
@@ -95,7 +95,7 @@ print(party.party_ID)
 
 <details><summary>Get a player's rank history</summary>
 
-**Last updated v0.1.0**
+**Last updated v0.1.1**
 
 Fetches a player's rank history
 
@@ -118,7 +118,7 @@ for update in comp_updates:
 
 <details><summary>Get a player by puuid</summary>
 
-**Last updated v0.1.0**
+**Last updated v0.1.1**
 
 Gets a player by their puuid
 
